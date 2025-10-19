@@ -1,0 +1,2 @@
+(def age (int 31))
+(type age)
