@@ -13,3 +13,27 @@ nil
 clj꞉user꞉> 
 ; Jack-in done.
 clj꞉user꞉> 
+#'annalyns-infiltration/can-fast-attack?
+clj꞉annalyns-infiltration꞉> 
+false
+clj꞉annalyns-infiltration꞉> 
+#'annalyns-infiltration/can-spy?
+clj꞉annalyns-infiltration꞉> 
+true
+clj꞉annalyns-infiltration꞉> 
+#'annalyns-infiltration/can-signal-prisoner?
+clj꞉annalyns-infiltration꞉> 
+false
+clj꞉annalyns-infiltration꞉> 
+#'annalyns-infiltration/can-signal-prisoner?
+clj꞉annalyns-infiltration꞉> 
+true
+clj꞉annalyns-infiltration꞉> 
+#'annalyns-infiltration/can-free-prisoner?
+clj꞉annalyns-infiltration꞉> 
+false
+clj꞉annalyns-infiltration꞉> 
+#'annalyns-infiltration/can-free-prisoner?
+clj꞉annalyns-infiltration꞉> 
+false
+clj꞉annalyns-infiltration꞉> 
